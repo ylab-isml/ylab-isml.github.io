@@ -181,5 +181,31 @@
       }
     ],
     "career": []
+  },
+  {
+    "id": "kim",
+    "name": "Gyeonho Kim",
+    "role": "Undergraduate Researcher",
+    "photoId": "gyeonho-kim",
+    "title": "B.S. Student, Materials Science and Engineering",
+    "office": "",
+    "email": "",
+    "phone": "",
+    "scholar": "",
+    "linkedin": "",
+    "bio": "I am an undergraduate student majoring in Materials Science and Engineering. With a growing interest in semiconductor technology and nanomaterials, I am passionate about exploring the fundamental properties of materials and their applications in advanced technologies. I aspire to become a dedicated and persistent researcher who continuously expands my knowledge, develops innovative ideas, and takes on challenging problems in the field of materials science.",
+    "history": [
+      {
+        "period": "2026 – present",
+        "text": "Undergraduate Research Assistant",
+        "place": "Y-Lab, Hanyang University"
+      },
+      {
+        "period": "Current",
+        "text": "B.S. in Materials Science and Engineering",
+        "place": "Hanyang University"
+      }
+    ],
+    "career": []
   }
 ]
